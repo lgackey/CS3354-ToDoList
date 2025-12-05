@@ -4,11 +4,37 @@
 package org.example;
 
 public class Task {
-    public String getGreeting() {
-        return "Hello World!";
+
+    private String taskName;
+    private boolean isCompleted;
+
+    public Task(String taskName_) {
+        taskName = taskName_;
     }
 
-    public static void main(String[] args) {
-        System.out.println(new Task().getGreeting());
+    public Task(String taskName_, boolean isCompleted_) {
+        taskName = taskName_;
+        isCompleted = isCompleted_;
+    }
+
+    public String getTaskName() {
+        return taskName;
+    }
+
+    public boolean getIsCompleted() {
+        return isCompleted;
+    }
+
+    public void setTaskName(String updatedName) {
+        taskName = updatedName;
+    }
+
+    public void setIsCompleted(boolean updatedCompletion) {
+        isCompleted = updatedCompletion;
+    }
+
+    @Override
+    public String toString() {
+        return taskName;
     }
 }
